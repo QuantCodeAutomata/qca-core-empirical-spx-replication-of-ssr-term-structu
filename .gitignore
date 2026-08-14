@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.venv/
+env/
+venv/
+
+# Raw data dumps (exploratory / not requested deliverables)
+data/*.csv
+data/*.parquet
+data/*.h5
+*.parquet
+*.h5
+
+# results/ directory contains explicitly requested deliverables — keep everything
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
